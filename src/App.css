@@ -231,3 +231,54 @@ section a:hover {
   border-radius: 8px;
   font-size: 15px;
 }
+
+/* Language Usage Chart */
+
+.language-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+  text-align: left;
+}
+
+.language-card {
+  padding: 15px;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 10px;
+}
+
+.language-card h3 {
+  margin: 0 0 8px;
+  color: #58a6ff;
+  font-size: 16px;
+}
+
+.language-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #8b949e;
+}
+
+.language-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.language-bar {
+  width: 100%;
+  height: 10px;
+  margin-top: 12px;
+  background: #30363d;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.language-progress {
+  height: 100%;
+  background: #58a6ff;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
