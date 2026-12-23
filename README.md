@@ -1,16 +1,81 @@
-# React + Vite
+# GitHub Profile Viewer
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive React application that allows users to search GitHub profiles and explore public repositories using the GitHub REST API.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://github-profile-viewer-beryl-two.vercel.app/
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Search GitHub profiles using usernames.
+- Display profile avatar, name, username and bio.
+- Show followers, following and public repository statistics.
+- Fetch the latest 10 updated public repositories.
+- Display repository descriptions, stars, forks and programming languages.
+- Direct links to GitHub profiles and repositories.
+- Loading indicators and error handling.
+- Responsive dark-themed user interface.
 
-## Expanding the Oxlint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React.js
+- JavaScript
+- CSS3
+- Vite
+- GitHub REST API
+
+## API Used
+
+GitHub Users API:
+
+https://api.github.com/users/{username}
+
+GitHub Repositories API:
+
+https://api.github.com/users/{username}/repos
+
+## Installation and Setup
+
+1. Clone the repository:
+
+   git clone https://github.com/Aman8076/github-profile-viewer.git
+
+2. Navigate to the project directory:
+
+   cd github-profile-viewer
+
+3. Install dependencies:
+
+   npm install
+
+4. Start the development server:
+
+   npm run dev
+
+5. Open the local URL shown in your terminal.
+
+## Project Structure
+
+src/
+├── assets/
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+
+public/
+package.json
+vite.config.js
+
+## Author
+
+Aman
+
+GitHub: https://github.com/Aman8076
+
+LinkedIn: https://www.linkedin.com/in/aman-a1439a282/
+
+## License
+
+This project is created for learning and internship purposes.
